@@ -110,20 +110,16 @@
 
 ## Apps
 
-* [Cawemo](https://cawemo.com/) - A web-based, collaborative modeling solution that uses bpmn-js for process modeling
 * [Camunda Desktop Modeler](https://github.com/camunda/camunda-modeler) - Implementation tool for [Camunda](https://camunda.com/) and an integrated modeling solution for BPMN, DMN, and Forms.
 * [Camunda Web Modeler](https://modeler.camunda.io/) - Web-based collaborative modeling and implementation tool powering [Camunda SaaS](https://camunda.io)
 * [bpmn-io-vs-code](https://github.com/bpmn-io/vs-code-bpmn-io) - Display and edit BPMN diagrams in VS Code using bpmn.io tools
 * [postit-js](https://github.com/pinussilvestrus/postit-js) - Create Post-it boards on a canvas editor
-* [Duckflow](https://duckflow.app) - Lightweight BPMN process designer application, based on bpmn.io
 * [bpmn-diff-bitbucket-plugin](https://github.com/domclick/bpmn-diff-bitbucket-plugin) - Bitbucket Server plugin for BPMN file versions visual comparison during pull-requests
-* [STORMBPMN](https://stormbpmn.com) - A web-based, collaborative modeling solution with BPMN validation, classic folder view for huge amount of diagrams
 * [Obsidian BPMN Plugin](https://github.com/joleaf/obsidian-bpmn-plugin) - A BPMN Viewer / Editor based on bpmn-js for [Obsidian](https://obsidian.md/)
 * [Miragon BPMN Modeler](https://github.com/Miragon/bpmn-modeler) - BPMN and DMN modeler shipping as a VS Code extension and standalone desktop app; supports Camunda 7, Camunda 8, Operaton, and CIB seven.
 * [bpmn-surf](https://github.com/kaoalllex/bpmn-surf) - Browser extension for Chrome and Firefox that shows visual BPMN and DMN diffs in GitLab merge requests and GitHub pull requests
 * [Diagit](https://github.com/Miragon/diagit) - Browser extension for Chrome, Firefox and Edge that renders BPMN and DMN diagrams with bpmn-js and dmn-js on GitHub and GitLab, and shows BPMN changes as a visual before/after diff in pull and merge requests
 * [BPMN-Pilot](https://github.com/Leylines-Prism/bpmn-pilot) - Browser BPMN editor built on bpmn-js, with a built-in AI assistant and an MCP server so a chat and external agents draw on the same diagram
-* [AlurKerja](https://alurkerja.com/bpmn-modeler) - Web-based BPMN 2.0 modeler built on bpmn-js, with token simulation, a form builder for user tasks, and a workflow engine that runs the diagrams; Indonesian and English UI
 
 ## Talks
 
