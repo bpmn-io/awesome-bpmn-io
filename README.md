@@ -30,6 +30,7 @@
 * [bpmn-js-examples](https://github.com/bpmn-io/bpmn-js-examples) - Large list of bpmn-js usage examples
 * [dmn-js-examples](https://github.com/bpmn-io/dmn-js-examples) - Set of dmn-js usage examples
 * [form-js-examples](https://github.com/bpmn-io/form-js-examples) - A collection of form-js examples
+* [Form.js Field Guide](https://samabaasi.github.io/formjs/) - Interactive lessons on extending form-js: custom components, properties panel, FEEL and expression properties, with the real editor in the browser
 * [bpmn-js walkthrough](https://bpmn.io/toolkit/bpmn-js/walkthrough/) - An overview over bpmn-js, usage scenarios and its underlying architecture
 * [bpmn.io demo](https://demo.bpmn.io/) - A getting started playground into the bpmn-io toolkit
 * [bpmn.io community forum](https://forum.bpmn.io/) - A friendly place to ask about all things related to our project
